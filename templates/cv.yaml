@@ -1,0 +1,143 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: "{{CV_NAME}}"
+  headline: "{{CV_HEADLINE}}"
+  location: "{{CV_LOCATION}}"
+  email: "{{CV_EMAIL}}"
+  photo: "{{CV_PHOTO}}"
+  phone: "{{CV_PHONE}}"
+  social_networks:
+    - network: GitHub
+      username: "{{CV_GITHUB_USERNAME}}"
+    - network: LinkedIn
+      username: "{{CV_LINKEDIN_USERNAME}}"
+  sections:
+    summary:
+      - An empathetic problem-solver with 10+ years' experience in full-stack web development, able to grapple with complex systems and deliver fit-for-purpose solutions using cloud technologies in stream-aligned product and platform teams. I believe in instilling a strong stewardship culture in the teams I work with, building products that respect each other's attention, strengthen communities and delight their users.
+      - "> For a detailed work experience breakdown, see my LinkedIn profile"
+    work_experience:
+      - company: TrendAI (Trend Micro)
+        position: Senior / Staff Software Engineer
+        start_date: 2024-03
+        end_date: present
+        location: Sydney, Australia
+        summary: Contributed to the Misconfigurations and Compliance domain of Trend Vision One, working across a distributed, cloud-native backend. Took on technical leadership across planning, backlog management, and feature scoping, and helped ship multiple AI-powered features into pilot.
+        highlights:
+          - Led the internationalisation & l10n efforts of the frontend and reporting pipeline — delivering shared libraries adopted across multiple product teams, and intergated to an auto-translations platform service.
+          - Evolved a multi-region report generation pipeline handling data ingestion and processing at large scale; improved observability to drive a 60% reduction in error incidence; surfaced usage metrics for data-driven backlog prioritisation.
+          - Led an incremental EmberJS to React migration to align to Trend's design system.
+          - Delivered an AI-driven time-series reporting system using AWS Bedrock, agent frameworks, and MCP tools on API Gateway and Lambda, querying an ADX data lake; contributed to pilot releases of AI-driven compliance scanning and report generation products.
+          - Contributed to a natural language security rules generator using AWS Bedrock and Mastra with domain-specific agent tools and prompt guardrails; integrated AI-driven auto-translation and verification workflows, delivering shared libraries as an internal platform service.
+          - Architected a solution to embed 2,000+ pages of daily-updated misconfiguration resolution content into Vision One from an external blog site, with no disruption to content-creators.
+      - company: TShirt-Ventures (HeyHubble)
+        position: Senior Software Engineer
+        start_date: 2022-11
+        end_date: 2023-11
+        location: Sydney, Australia
+        summary: Feature lead and acting team lead for the HeyHubble NDIS support-provider platform. Balanced hands-on technical delivery with backlog management, stakeholder alignment, and process improvements.
+        highlights:
+          - Helped architect and implement the backend for the participant portal, novel revenue-stream experiments, and a support provider recommendation system; incrementally adopted modular-monolith patterns to manage growing system complexity.
+          - Built an event-driven ML invoice-correction pipeline with latency and failure metrics aggregation, establishing a reusable pattern for ML integration against business processes.
+          - Implemented analytics capabilities by integrating Segment events into the Databricks data lake, enabling downstream event enrichment and analysis.
+      - company: Brighte
+        position: Senior Software Engineer
+        start_date: 2022-05
+        end_date: 2022-11
+        location: Sydney, Australia
+        highlights:
+          - Built a KeystoneJS headless CMS and Next.js SSR frontend; contributed to strangling legacy PHP microservices, two-way Postgres data sync, and a company-wide Design System.
+      - company: Airtasker
+        position: Senior Software Engineer (L3)
+        start_date: 2020-09
+        end_date: 2022-04
+        location: Sydney, Australia
+        summary: Acted as technical lead for a small team building a foundational async messaging platform to enable decoupling of the Rails monolith. Contributed broadly across platform engineering including performance, observability, and product-facing backend work.
+        highlights:
+          - Led the design and delivery of a fault-tolerant inter-service messaging system on SNS/SQS, including producer/consumer libraries, CloudEvent spec, and Terraform modules; adopted by multiple teams in production, directly enabling further decoupling of the Rails monolith.
+          - Diagnosed and resolved a NodeJS BFF memory leak, cutting p95 latency from 1000ms+ to under 400ms and halving memory; added Redis caching that reduced Listings landing-page p95 by 70%.
+          - Contributed to a backend for the Listings product landing page, including a tag-based categorisation system allowing marketing-defined themes to evolve independently of user-created listings. This involved data modelling, BFF endpoint design, and the CRUD service supporting theme management.
+      - company: Airtasker
+        position: Software Engineer (L2)
+        start_date: 2019-01
+        end_date: 2020-09
+        location: Sydney, Australia
+        highlights:
+          - Helped design and implement the Kotlin/Spring Boot BFF service and service chassis (Armeria, gRPC-web, CI/CD, Kubernetes, Terraform), cutting new-service setup from months to days; standardised logging and error reporting; led the Bugsnag to Sentry migration, halving error-aggregation costs.
+      - company: IR (Integrated Research) and Data Republic
+        position: Graduate to Advanced Software Engineer
+        start_date: 2015-01
+        end_date: 2018-12
+        location: Sydney, Australia
+        highlights:
+          - Contributed to a large-scale AWS data ingestion pipeline (IoT, Kinesis, DynamoDB, Lambda) for a UC network troubleshooting product; built the Angular diagnostic web app; co-built the Skype for Business monitoring solution as NodeJS microservices over RabbitMQ; designed a fault-tolerant MQTT async messaging library.
+    skills:
+      - label: "Languages & Runtimes"
+        details: TypeScript, JavaScript, NodeJS, Kotlin, JVM
+      - label: Frameworks and Tools
+        details: "React, NextJS, Ember, Spring Boot, gRPC, GraphQL, Playwright, Terraform, Docker, Kubernetes, Gradle, Redis, i18next, Mastra, LangChain"
+      - label: Cloud Technologies
+        details: "AWS (Bedrock, Lambda, SQS/SNS, DynamoDB, Kinesis, Fargate, CloudWatch, CloudFront, S3, Step Functions), Grafana, Databricks, OpenSearch"
+    education:
+      - institution: University of Sydney
+        area: Science (Advanced) and Commerce
+        degree: Bachelor
+        start_date: 2010-01
+        end_date: 2015-01
+        location:
+        summary: Major in Computer Science and Finance
+        highlights:
+          - Dean's Awards for Academic Excellence (2010, 2011, 2013)
+          - Microsoft Research Asia Prize for Software Development Projects (2014)
+      - institution: University of Edinburgh
+        area: Informatics
+        degree: Study Abroad Program
+        start_date: 2014-01
+        end_date: 2015-12
+        location:
+        highlights:
+          - Post-graduate courses in Embedded Systems, Robotics, Neuroscience.
+design:
+  theme: moderncv
+  typography:
+    font_family:
+      body: XCharter
+      name: XCharter
+      headline: XCharter
+      connections: XCharter
+      section_titles: XCharter
+    font_size:
+      name: "11pt"
+      section_titles: "1.3em"
+    bold:
+      name: true
+  page:
+    size: a4
+    top_margin: 0.6in
+    bottom_margin: 0.6in
+    left_margin: 0.6in
+    right_margin: 0.6in
+    show_footer: false
+    show_top_note: false
+  entries:
+    short_second_row: true
+
+locale:
+  language: english
+settings:
+  current_date: today
+  render_command:
+    output_folder: build
+    design:
+    locale:
+    typst_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.typ
+    pdf_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.md
+    html_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.html
+    png_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: true
+  bold_keywords: []
+  pdf_title: NAME - CV

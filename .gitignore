@@ -1,0 +1,11 @@
+build/
+*.egg-info/
+__pycache__/
+*.pyc
+.rumdl_cache/
+.claude/worktrees
+personal-info.env
+/cv.yaml
+images/*.png
+images/*.jpg
+.DS_Store

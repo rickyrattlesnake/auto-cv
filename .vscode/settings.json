@@ -1,0 +1,9 @@
+{
+  "cSpell.language": "en-au, en",
+  "chat.promptFilesLocations": {
+    ".claude/commands": true
+  },
+  "chat.agentSkillsLocations": {
+    ".claude/skills": true
+  }
+}

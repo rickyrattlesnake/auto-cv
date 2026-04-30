@@ -1,0 +1,25 @@
+[project]
+name = "cv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mistletoe>=1.5.1",
+    "python-dotenv>=1.2.2",
+    "rendercv[full]>=2.8",
+]
+
+[project.scripts]
+load-personal-info = "cv.load_personal_info:main"
+linkedin-convert = "cv.convert_experiences_to_linkedin_format:main"
+
+[tool.uv]
+package = true
+
+[tool.uv.sources]
+
+[dependency-groups]
+dev = [
+    "rumdl>=0.1.84",
+]
