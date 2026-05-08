@@ -21,14 +21,13 @@ cv:
         start_date: 2024-03
         end_date: present
         location: Sydney, Australia
-        summary: Contributed to the Misconfigurations and Compliance domain of Trend Vision One, working across a distributed, cloud-native backend. Took on technical leadership across planning, backlog management, and feature scoping, and helped ship multiple AI-powered features into pilot.
+        summary: Contributed to the Misconfigurations and Compliance domain of Trend Vision One, working across a large-scale distributed, cloud-native backend. Took on technical leadership across planning, backlog management, and feature scoping, and contributed to pilot releases of AI-driven compliance scanning and report generation features.
         highlights:
-          - Led the internationalisation & l10n efforts of the frontend and reporting pipeline — delivering shared libraries adopted across multiple product teams, and intergated to an auto-translations platform service.
-          - Evolved a multi-region report generation pipeline handling data ingestion and processing at large scale; improved observability to drive a 60% reduction in error incidence; surfaced usage metrics for data-driven backlog prioritisation.
-          - Led an incremental EmberJS to React migration to align to Trend's design system.
-          - Delivered an AI-driven time-series reporting system using AWS Bedrock, agent frameworks, and MCP tools on API Gateway and Lambda, querying an ADX data lake; contributed to pilot releases of AI-driven compliance scanning and report generation products.
-          - Contributed to a natural language security rules generator using AWS Bedrock and Mastra with domain-specific agent tools and prompt guardrails; integrated AI-driven auto-translation and verification workflows, delivering shared libraries as an internal platform service.
-          - Architected a solution to embed 2,000+ pages of daily-updated misconfiguration resolution content into Vision One from an external blog site, with no disruption to content-creators.
+          - Led the internationalisation and localisation efforts of the frontend and reporting pipeline, delivering shared libraries adopted across multiple product teams and integrated to an auto-translations platform service.
+          - Maintained and evolved a large-scale, multi-region report generation pipeline. Improved observability via CloudWatch and Grafana, driving a 60% reduction in error incidence. Surfaced feature usage metrics to support data-driven backlog prioritisation.
+          - Architected a solution to embed 2,000+ pages of daily-updated security content into Vision One, automating conversion via CI/CD without disrupting content creators.
+          - Delivered an AI-driven pilot feature for time-series reporting using Bedrock, agent frameworks, and MCP tools on API Gateway and Lambda, querying an ADX data lake.
+          - Contributed to a natural language security rules generator using Bedrock and Mastra with domain-specific agent tools and prompt guardrails; integrated AI-driven auto-translation and verification workflows, delivering shared libraries as an internal platform service.
       - company: TShirt-Ventures (HeyHubble)
         position: Senior Software Engineer
         start_date: 2022-11
@@ -38,7 +37,7 @@ cv:
         highlights:
           - Helped architect and implement the backend for the participant portal, novel revenue-stream experiments, and a support provider recommendation system; incrementally adopted modular-monolith patterns to manage growing system complexity.
           - Built an event-driven ML invoice-correction pipeline with latency and failure metrics aggregation, establishing a reusable pattern for ML integration against business processes.
-          - Implemented analytics capabilities by integrating Segment events into the Databricks data lake, enabling downstream event enrichment and analysis.
+          - Worked closely with AWS consultants to plan and pilot a service migration onto new AWS accounts aligned with security best practices, in preparation for ISO 27001 certification.
       - company: Brighte
         position: Senior Software Engineer
         start_date: 2022-05
