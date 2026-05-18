@@ -9,3 +9,4 @@ personal-info.env
 images/*.png
 images/*.jpg
 .DS_Store
+/private

@@ -25,6 +25,7 @@ report generation features.
   as an internal platform service.
 - Surfaced feature usage metrics via CloudWatch and Grafana to support data-driven backlog prioritisation.
 - Involved in hiring, mentoring, repo documentation automation, and E2E test generation via agent workflows.
+- **DRAFT** Reduce load spike on daily report generation and after every scan -> helped a junior engineer implement a queue after a scan, proper domain splitting
 
 ### Awards
 
